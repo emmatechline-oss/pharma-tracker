@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PharmTrack</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <header class="header">
+      <h1 class="logo">PharmTrack</h1>
+      <button class="menu-btn" aria-label="Menu">&#9776;</button>
+    </header>
+
+    <main>
+      <section class="summary">
+        <div class="card">
+          <p class="card-label">Total drugs</p>
+          <p class="card-number" id="total-count">128</p>
+        </div>
+        <div class="card card-warning">
+          <p class="card-label">Low stock</p>
+          <p class="card-number" id="low-count">9</p>
+        </div>
+      </section>
+
+      <section class="toolbar">
+        <input type="text" id="search" placeholder="Search drugs">
+        <button type="button" id="add-btn">Add</button>
+      </section>
+
+      <section class="inventory">
+        <h2>Inventory</h2>
+        <div id="drug-list"></div>
+        </section>
+    </main>
+  </body>
+  <script src="script.js"></script>
+</html>
